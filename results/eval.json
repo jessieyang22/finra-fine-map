@@ -1,0 +1,12 @@
+{
+  "tuning_sample": {
+    "n": 30,
+    "primary_agree": 29,
+    "bucket_agree": 29
+  },
+  "holdout_sample": {
+    "n": 20,
+    "primary_agree": 18,
+    "bucket_agree": 20
+  }
+}

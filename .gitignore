@@ -1,0 +1,8 @@
+# FINRA PDFs and per-case rows name firms, so they stay local. fetch.py rebuilds them.
+data/raw/
+data/cases.csv
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store

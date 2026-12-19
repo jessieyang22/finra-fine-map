@@ -1,0 +1,25 @@
+{
+  "source": "FINRA monthly Disciplinary and Other FINRA Actions, Jan to Dec 2026 reports, Firms Fined sections",
+  "firm_fine_cases": 123,
+  "total_fines_usd": 58535000,
+  "median_fine_usd": 125000,
+  "bucket_categories": [
+    "trade_reporting",
+    "ecomms_records",
+    "market_conduct"
+  ],
+  "bucket_cases_primary": 44,
+  "bucket_case_share_pct": 35.8,
+  "bucket_fines_usd": 38985000,
+  "bucket_fine_share_pct": 66.6,
+  "bucket_cases_any_label": 61,
+  "bucket_case_share_any_pct": 49.6,
+  "largest_case_category": "market_conduct",
+  "largest_case_fine_usd": 20000000,
+  "bucket_fine_share_ex_largest_pct": 49.3,
+  "bucket_supervision_share_pct": 93.2,
+  "all_supervision_share_pct": 79.7,
+  "bucket_median_fine_usd": 130000,
+  "other_median_fine_usd": 125000,
+  "cases_with_restitution": 2
+}
